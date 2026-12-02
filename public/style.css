@@ -54,3 +54,49 @@
 .room-footer{padding-top:6px;gap:8px;font-size:10px}
 @media(max-width:850px){.workspace{gap:6px;padding:6px 0;grid-template-columns:minmax(0,1fr) 215px}.screen-panel{padding:7px}.camera-panel{padding:7px}}
 @media(max-width:650px){.room-screen{padding:0 7px 8px}.workspace{height:auto;max-height:none;padding:6px 0;gap:7px}.screen-panel{padding:7px;min-height:42vh}.screen-stage{min-height:210px}.camera-panel{padding:7px}.video-grid{grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:5px}.video-tile{aspect-ratio:1!important;min-height:0;height:auto!important}.camera-tools{max-height:none;overflow:visible}.room-header{min-height:52px;padding:6px 0}.room-footer{padding-top:6px}}
+
+/* VEEST — identidade alienígena / retro-tech */
+:root{color-scheme:dark;--bg:#050a0d;--panel:#0b1518;--panel2:#102126;--line:#1b3b3d;--green:#a8f542;--green2:#35d889;--text:#edfff7;--muted:#8ba9a6;--red:#ed7d8c;--cyan:#3de6d0}
+html,body{background-color:var(--bg);background-image:radial-gradient(ellipse at 50% -12%,#123b38 0%,#081619 42%,#050a0d 78%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#7bffce 1px,transparent 1px),radial-gradient(#a8f542 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:11px 19px,47px 61px;z-index:0}
+#app{position:relative;z-index:1}
+.home-screen{position:relative}
+.brand-mark{width:116px;height:116px;border:1px solid #2a7770;border-radius:27px;margin-bottom:24px;background:linear-gradient(145deg,#102a2b,#071113);box-shadow:0 0 0 6px #3de6d00a,0 0 42px #20dba32b;overflow:hidden}
+.brand-mark img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.home-screen .eyebrow{color:var(--cyan);letter-spacing:4px}
+.home-screen h1{font-size:clamp(42px,7vw,68px);letter-spacing:7px;text-shadow:0 0 24px #a8f54222}
+.home-screen h1 span{color:var(--green)}
+.intro{color:#a6c4bc;letter-spacing:.2px}
+.home-actions{gap:13px}
+.primary{background:linear-gradient(135deg,#c4ff5b,#7be83e);color:#07110b;box-shadow:0 0 20px #a8f5421c}
+.primary:hover{background:#d5ff82;box-shadow:0 0 24px #a8f5423b}
+.secondary{background:#102326;color:#dffbf1;border:1px solid #28605b}
+.secondary:hover{background:#173432;border-color:#3de6d0}
+.join-box input{background:#091619;border-color:#204747}
+.join-box input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #3de6d01c}
+.footnote span{color:var(--green);padding:0 5px}
+.room-header{border-color:#1b3b3d}
+.mini-brand{display:flex;align-items:center;gap:8px;letter-spacing:2px;color:var(--green)}
+.mini-brand img{width:34px;height:34px;border-radius:8px;image-rendering:pixelated}
+.mini-brand small{font-size:8px;letter-spacing:1.4px;color:var(--muted);font-weight:600;margin-left:2px}
+.mini-brand span{color:var(--green);margin:0}
+.screen-panel,.camera-panel{background:linear-gradient(155deg,#0c1b1d,#081114);border-color:#1b4241;box-shadow:inset 0 1px #ffffff08,0 10px 35px #0003}
+.screen-stage{background:#020709;border-color:#1c4642}
+.placeholder-icon{display:flex;justify-content:center}
+.placeholder-icon img{width:72px;height:72px;image-rendering:pixelated;opacity:.88;filter:drop-shadow(0 0 15px #3de6d044)}
+.placeholder h3{color:#eafff6}
+.placeholder p,.hint{color:#8eaaa6}
+.status{border-color:#28504b;background:#0a1919}
+.status.live{color:var(--green);border-color:#6eae36;background:#15240d}
+.count{background:#203b24;color:var(--green)}
+.video-tile{background:#03090b;border-color:#23504b}
+.video-tile .name{background:#071614eF;border-color:#2b6b5f}
+.camera-tools{border-color:#1b3b3d}
+.tool-title{color:var(--cyan)}
+.camera-tools select{background:#091719;border-color:#28504b}
+.camera-tools input[type="range"],.screen-audio-panel input{accent-color:var(--green)}
+.upload-label,.text-button{color:var(--cyan)}
+.danger-outline{border-color:#78434d;color:#ff9da8}
+.toast{background:#102b29;border-color:#3b8d79;box-shadow:0 8px 30px #0009}
+.room-footer{border-color:#1b3b3d}
+@media(max-width:650px){.mini-brand small{display:none}.brand-mark{width:100px;height:100px}}
