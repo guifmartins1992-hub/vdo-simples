@@ -122,3 +122,38 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;ba
 @media(max-width:600px){.home-screen .brand-mark{width:68px;height:68px}.home-screen .eyebrow{font-size:11px}.home-screen h1{font-size:48px}.home-screen .intro{font-size:14px;margin-bottom:28px}.home-screen .footnote{margin-top:48px}}
 /* Pixel art stays crisp at every size */
 .brand-mark img,.mini-brand img,.placeholder-icon img{image-rendering:pixelated}
+
+/* VEEST RETRO PIXEL GAME THEME */
+:root{--bg:#050b08;--panel:#0b1710;--panel2:#102318;--line:#294b34;--green:#39e879;--green2:#a9ff55;--text:#f1fff4;--muted:#9ab3a0}
+*,*::before,*::after{font-family:'Pixelify Sans',monospace!important}
+body{background-color:#050b08;background-image:linear-gradient(180deg,#0a1a10 0%,#050b08 72%);image-rendering:pixelated}
+body:before{opacity:.2;background-image:radial-gradient(#8affae 1px,transparent 1px);background-size:24px 24px}
+.home-screen{background:radial-gradient(ellipse at 50% 45%,#102519 0%,#08130c 52%,#050b08 100%)}
+.home-screen .brand-mark{width:112px;height:112px;margin:0 0 24px;border:3px solid #286744;border-radius:8px;background:#07120b;box-shadow:5px 5px 0 #020604,0 0 26px #39e87930;padding:5px}
+.home-screen .brand-mark img{image-rendering:pixelated;filter:none}
+.home-screen .eyebrow{display:none}
+.home-screen h1{font-size:clamp(52px,8vw,76px);font-weight:700;letter-spacing:1px;line-height:1;margin:0;color:#f1fff4;text-shadow:3px 3px 0 #14271a}
+.home-screen h1 .veest-v{color:#39e879}
+.home-screen h1 span:last-child{color:#39e879}
+.home-screen .intro{font-size:clamp(12px,1.5vw,16px);letter-spacing:0;color:#a6b9aa;margin:24px 0 34px}
+.home-screen .home-actions{width:min(100%,390px);gap:12px}
+button{border-radius:3px!important;border:2px solid #3b714c!important;box-shadow:3px 3px 0 #020604;transition:filter .1s,transform .1s!important}
+button:hover{transform:translate(-1px,-1px)!important;filter:brightness(1.12)}
+button:active{transform:translate(2px,2px)!important;box-shadow:1px 1px 0 #020604}
+.primary,.home-screen .primary{background:#35df78!important;color:#031008!important;border-color:#75ff9d!important}
+.secondary,.home-screen .join-box .secondary{background:#14271a!important;color:#eaffef!important;border-color:#42694b!important}
+.home-screen .join-box input{border:2px solid #31543a;border-radius:3px;background:#09150d;color:#f1fff4;box-shadow:inset 2px 2px 0 #020804;letter-spacing:3px}
+.home-screen .join-box input::placeholder{font-size:13px;letter-spacing:3px;color:#829b88}
+.home-screen .footnote{font-size:10px;color:#829987;margin-top:68px}
+.room-header,.room-footer{border-color:#294b34}
+.screen-panel,.camera-panel{border:2px solid #294b34;border-radius:5px;background:#0a170f;box-shadow:4px 4px 0 #020604}
+.screen-stage,.video-tile{border:2px solid #294b34;border-radius:3px;background:#030805}
+.status,.count,.video-tile .name,.screen-owner,.toast,.camera-tools select,.join-box input{border-radius:3px!important}
+.mini-brand{font-family:'Pixelify Sans',monospace}
+.mini-brand img{border-radius:3px;border:1px solid #315b3d}
+.mini-brand span{color:#39e879}
+.mini-brand small{display:none!important}
+.eyebrow,.tool-title{font-family:'Pixelify Sans',monospace;letter-spacing:1px}
+.camera-tools select{border:2px solid #31543a}
+.room-screen .controls button,.camera-actions button,.camera-tools button,.room-header button,.room-footer button{border-radius:3px!important}
+@media(max-width:600px){.home-screen .brand-mark{width:96px;height:96px}.home-screen h1{font-size:54px}.home-screen .footnote{margin-top:48px}}
