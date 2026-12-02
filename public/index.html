@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b09">
-  <title>VDO Simples</title>
+  <meta name="theme-color" content="#050a0d">
+  <meta name="description" content="Veest — salas privadas para compartilhar sua tela e câmeras em tempo real.">
+  <title>Veest — Virtual Meet Stream</title>
+  <link rel="icon" type="image/svg+xml" href="/veest-logo.svg">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <main id="app">
     <section id="home" class="home-screen">
-      <div class="brand-mark">▣</div>
-      <p class="eyebrow">SALAS PRIVADAS • TEMPO REAL</p>
-      <h1>VDO <span>SIMPLES</span></h1>
-      <p class="intro">Compartilhe sua tela. Veja quem está com você.</p>
+      <div class="brand-mark"><img src="/veest-logo.svg" alt="Símbolo alienígena Veest"></div>
+      <p class="eyebrow">VIRTUAL MEET STREAM</p>
+      <h1>VEE<span>ST</span></h1>
+      <p class="intro">Entre na sala. Conecte sua equipe. Compartilhe o momento.</p>
       <div class="home-actions">
         <button id="createBtn" class="primary">＋ Criar sala</button>
         <div class="join-box">
@@ -22,12 +24,12 @@
         </div>
       </div>
       <p id="homeError" class="error" role="alert"></p>
-      <p class="footnote">Sem cadastro • Sem limite artificial de duração</p>
+      <p class="footnote">Sem cadastro <span>✦</span> Sem limite artificial de duração</p>
     </section>
 
     <section id="room" class="room-screen hidden">
       <header class="room-header">
-        <div class="mini-brand"><span>▣</span> VDO SIMPLES</div>
+        <div class="mini-brand"><img src="/veest-logo.svg" alt=""> <span>VEEST</span><small>VIRTUAL MEET STREAM</small></div>
         <div class="room-meta"><span id="roomCodeLabel"></span><button id="copyCodeBtn" class="text-button">Copiar código</button></div>
         <button id="leaveBtn" class="danger-outline">Sair da sala</button>
       </header>
@@ -35,13 +37,13 @@
       <div class="workspace">
         <section id="screenPanel" class="screen-panel">
           <div class="panel-heading">
-            <div><p class="eyebrow">COMPARTILHAMENTO</p><h2>Transmissão</h2></div>
+            <div><p class="eyebrow">TRANSMISSÃO AO VIVO</p><h2>Compartilhamento</h2></div>
             <span id="screenStatus" class="status">Ninguém transmitindo</span>
           </div>
           <div class="screen-stage">
             <div id="screenPlaceholder" class="placeholder">
-              <div class="placeholder-icon">▣</div>
-              <h3>A tela compartilhada aparecerá aqui</h3>
+              <div class="placeholder-icon"><img src="/veest-logo.svg" alt=""></div>
+              <h3>A transmissão vai aparecer aqui</h3>
               <p>Qualquer participante pode iniciar uma transmissão. Apenas uma por vez.</p>
             </div>
             <video id="remoteScreen" autoplay playsinline class="hidden"></video>
@@ -60,7 +62,7 @@
 
         <aside id="cameraPanel" class="camera-panel">
           <div class="camera-heading">
-            <div><p class="eyebrow">SALA AO VIVO</p><h2>Câmeras <b id="memberCount" class="count">1</b></h2></div>
+            <div><p class="eyebrow">SINAL DA EQUIPE</p><h2>Câmeras <b id="memberCount" class="count">1</b></h2></div>
             <span id="cameraStatus" class="status">Câmera desligada</span>
           </div>
           <div id="videoGrid" class="video-grid"></div>
@@ -104,6 +106,6 @@
   </main>
   <div id="toast" class="toast" role="status"></div>
   <script src="/socket.io/socket.io.js"></script>
-  <script src="/app.js?v=20261121-window-audio1"></script>
+  <script src="/app.js?v=veest-20261202"></script>
 </body>
 </html>
