@@ -100,3 +100,26 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;ba
 .toast{background:#102b29;border-color:#3b8d79;box-shadow:0 8px 30px #0009}
 .room-footer{border-color:#1b3b3d}
 @media(max-width:650px){.mini-brand small{display:none}.brand-mark{width:100px;height:100px}}
+
+
+/* VEEST home screen — referência original, reinterpretada em pixel art */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap');
+.home-screen{background:radial-gradient(ellipse at 50% 48%,#0b1b13 0%,#07110c 48%,#050a07 100%);gap:0}
+.home-screen .brand-mark{width:76px;height:76px;margin:0 0 22px;border:1px solid #276d4c;border-radius:17px;background:#09160f;box-shadow:0 0 0 5px #36df8210,0 0 32px #36df8222;overflow:hidden}
+.home-screen .brand-mark img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated;filter:drop-shadow(0 0 8px #43e68a22)}
+.home-screen .eyebrow{font-family:'Pixelify Sans',monospace;font-size:13px;letter-spacing:2px;color:#43e68a;margin:0 0 12px}
+.home-screen h1{font-family:'Pixelify Sans',monospace;font-size:clamp(48px,7vw,66px);font-weight:700;letter-spacing:3px;line-height:1.05;margin:0;color:#edfff4;text-shadow:0 0 22px #43e68a18}
+.home-screen h1 span{color:#43e68a}
+.home-screen .intro{font-family:'DM Sans',sans-serif;font-size:16px;color:#91a99a;margin:18px 0 34px}
+.home-screen .home-actions{width:min(100%,360px);gap:11px}
+.home-screen .primary{min-height:44px;background:#35d879;color:#041108;border:1px solid #48ed8d;box-shadow:0 0 18px #35d8791c}
+.home-screen .primary:hover{background:#65ee98}
+.home-screen .join-box{gap:10px}
+.home-screen .join-box input{min-height:49px;background:#0c1710;border:1px solid #26382c;letter-spacing:4px}
+.home-screen .join-box input::placeholder{color:#788d7e}
+.home-screen .join-box .secondary{min-height:45px;background:#142219;border:1px solid #3a5943}
+.home-screen .footnote{font-size:11px;color:#718779;margin-top:72px}
+.home-screen .error{margin:8px 0 0}
+@media(max-width:600px){.home-screen .brand-mark{width:68px;height:68px}.home-screen .eyebrow{font-size:11px}.home-screen h1{font-size:48px}.home-screen .intro{font-size:14px;margin-bottom:28px}.home-screen .footnote{margin-top:48px}}
+/* Pixel art stays crisp at every size */
+.brand-mark img,.mini-brand img,.placeholder-icon img{image-rendering:pixelated}
