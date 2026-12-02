@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
-  <rect width="64" height="64" rx="12" fill="#07120e"/>
-  <!-- ET eyes, behind the antenna-V -->
-  <path fill="#010405" d="M7 27h5v-5h6v-4h9v3h5v6h3v12h-4v6H20v-3h-6v-5h-4v-5H7zM57 27h-5v-5h-6v-4h-9v3h-5v6h-3v12h4v6h11v-3h6v-5h4v-5h3z"/>
-  <path fill="#101d20" d="M12 27h5v-4h7v4h4v9h-4v5h-8v-4h-4zM52 27h-5v-4h-7v4h-4v9h4v5h8v-4h4z"/>
-  <path fill="#d9fff0" d="M16 25h5v3h-5zM48 25h-5v3h5z"/>
-  <!-- antennae forming a bold pixel V -->
-  <path fill="#b9ff4b" d="M8 5h10v5h5v5h5v5h5v5h5v5h5v5h5v5h5v5H45v-5h-5v-5h-5v-5h-5v-5h-5v-5h-5v-5h-5v-5H8z"/>
-  <path fill="#43e68a" d="M46 5h10v10h-5v5h-5v5h-5v5h-5v5h-5v5h-5v5h-5v5H14v-5h5v-5h5v-5h5v-5h5v-5h5v-5h5v-5h5z"/>
-  <path fill="#eaff9b" d="M8 5h10v5H8zM46 5h10v5H46z"/>
-  <path fill="#0b1713" d="M27 39h10v5H27zM29 44h6v5h-6z"/>
-  <path fill="#43e68a" d="M29 49h6v5h-6z"/>
+ <rect width="64" height="64" fill="#07120b"/>
+ <!-- large black alien eyes behind the antenna V -->
+ <path fill="#020504" d="M4 25h4v-6h6v-5h10v4h5v8h3v15h-4v8H17v-4h-6v-6H7v-7H4zM60 25h-4v-6h-6v-5H40v4h-5v8h-3v15h4v8h11v-4h6v-6h4v-7h3z"/>
+ <path fill="#101d15" d="M9 25h5v-5h8v5h4v13h-4v7h-8v-5h-5zM55 25h-5v-5h-8v5h-4v13h4v7h8v-5h5z"/>
+ <path fill="#d9ffe1" d="M15 22h5v4h-5zM49 22h-5v4h5z"/>
+ <!-- two pixel antennae, meeting as a V at the center -->
+ <path fill="#39e879" d="M5 4h10v5h5v5h5v5h5v5h5v5h5v5h5v5h5v5H40v-5h-5v-5h-5v-5h-5v-5h-5v-5h-5v-5h-5v-5H5z"/>
+ <path fill="#a9ff55" d="M49 4h10v10h-5v5h-5v5h-5v5h-5v5h-5v5h-5v5h-5v5H20v-5h5v-5h5v-5h5v-5h5v-5h5v-5h5v-5h5z"/>
+ <path fill="#baff76" d="M5 4h10v5H5zM49 4h10v5H49z"/>
+ <path fill="#07120b" d="M27 39h10v5H27z"/>
+ <path fill="#39e879" d="M29 44h6v5h-6zM30 49h4v5h-4z"/>
 </svg>
